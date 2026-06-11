@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (Sensitive study logs)
+data/*.csv
+!data/.gitkeep
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Charts/Outputs
+charts/
+*.png
+*.jpg
